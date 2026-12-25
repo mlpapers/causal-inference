@@ -1,5 +1,7 @@
 # Causal Inference
 
+What would change under an intervention? This review separates the assumptions that identify an effect from the methods that estimate it. A second question is which causal structures observations or changes of environment can distinguish.
+
 ## Frameworks and surveys
 
 - **Causal inference in statistics** - Connects structural models, interventions, counterfactuals, and potential outcomes; emphasizes that causal conclusions depend on assumptions beyond observed associations. [Pearl 2009](<https://ftp.cs.ucla.edu/pub/stat_ser/r350.pdf> "Causal inference in statistics: An overview; Statist. Surv.").
